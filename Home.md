@@ -12,7 +12,7 @@
 
 ### Modal system
 
-Create the modal
+**Create the modal**
 ```HTML
 <div class="modal" data-id="testModal">
     <button class="modal__close js-modal-close">
@@ -26,7 +26,8 @@ Create the modal
 </div>
 ```
 
-Create the trigger
+**Create the trigger**
+The data-modal-content is optional, and can be used to add dynamic content to the modal. Its value is json.
 ```HTML
 <button class="button js-modal"
         data-modal-id="testModal"
@@ -35,7 +36,7 @@ Create the trigger
 </button>
 ```
 
-Add (optional) dynamic fields to modal
+**Add (optional) dynamic fields to modal**
 ```HTML
 ...
     <div class="modal__body">
