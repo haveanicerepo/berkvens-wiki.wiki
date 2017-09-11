@@ -26,7 +26,7 @@
 </div>
 ```
 
-**Create the trigger**
+**Create the trigger**  
 The data-modal-content is optional, and can be used to add dynamic content to the modal. Its value is json.
 ```HTML
 <button class="button js-modal"
