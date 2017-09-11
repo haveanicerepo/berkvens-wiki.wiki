@@ -1,12 +1,12 @@
 ### Linked Validation
 
 **1. Source/parent**
-```
+```HTML
 <button class="js-linked-validation" data-validation-id="exampleId">When I click this, validate something else</button>
 ```
 
 **2. Associate(s)**
-```
+```HTML
 <p data-validation-parent="exampleId" data-validation-msg="Fill this out first"></p>
 ```
 
@@ -27,7 +27,7 @@ Create the modal
 ```
 
 Create the trigger
-```
+```HTML
 <button class="button js-modal"
         data-modal-id="testModal"
         data-modal-content='{"title":"Test Modal", "inputId":1234}'>
@@ -36,7 +36,7 @@ Create the trigger
 ```
 
 Add (optional) dynamic fields to modal
-```
+```HTML
 ...
     <div class="modal__body">
         <!-- over here, the h2 tag will be filled with the title from the data-modal-content attribute -->
