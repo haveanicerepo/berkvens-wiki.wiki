@@ -12,7 +12,41 @@
 
 ### Modal system
 
-modal system
+Create the modal
+```
+<div class="modal" data-id="testModal">
+    <button class="modal__close js-modal-close">
+        <svg class="modal__close__icon"><use xlink:href="#close"></use></svg>
+        <span class="modal__close__text">Sluiten</span>
+    </button>
+ 
+    <div class="modal__body">
+
+    </div>
+</div>
+```
+
+Create the trigger
+```
+<button class="button js-modal"
+        data-modal-id="testModal"
+        data-modal-content='{"title":"Test Modal", "inputId":1234}'>
+    <span class="button__text">Show test modal</span>
+</button>
+```
+
+Add (optional) dynamic fields to modal
+```
+...
+    <div class="modal__body">
+        <!-- over here, the h2 tag will be filled with the title from the data-modal-content attribute -->
+        <h2 class="js-modal-title"></h2>
+
+        <!-- On input fields however, the value will be filled -->
+        <input type="hidden" class="js-modal-inputId" />
+    </div>
+...
+```
 
 ### Tooltip system
  tooltip system
