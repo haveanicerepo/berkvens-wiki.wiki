@@ -13,7 +13,7 @@
 ### Modal system
 
 Create the modal
-```
+```HTML
 <div class="modal" data-id="testModal">
     <button class="modal__close js-modal-close">
         <svg class="modal__close__icon"><use xlink:href="#close"></use></svg>
