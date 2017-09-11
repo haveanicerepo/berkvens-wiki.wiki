@@ -1,4 +1,4 @@
-### Linked Validation
+## Linked Validation
 
 **1. Source/parent**
 ```HTML
@@ -10,7 +10,7 @@
 <p data-validation-parent="exampleId" data-validation-msg="Fill this out first"></p>
 ```
 
-### Modal system
+## Modal system
 
 **Create the modal**
 ```HTML
@@ -49,5 +49,5 @@ The data-modal-content is optional, and can be used to add dynamic content to th
 ...
 ```
 
-### Tooltip system
+## Tooltip system
  tooltip system
