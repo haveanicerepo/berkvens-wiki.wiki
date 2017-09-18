@@ -1,6 +1,11 @@
 ## Linked Validation
 
 **1. Source/parent**
+When this button is clicked, it triggers the following actions:
+- Gets all associated DOM elements via 'data-validation-paren="[data-validation-id]"'
+- Checks to see if any of them are empty, if so:
+    - Each element that is empty gets an individual error message
+    - The trigger's other event handlers are removed
 ```HTML
 <button class="js-linked-validation" data-validation-id="exampleId">When I click this, validate something else</button>
 ```
@@ -9,6 +14,8 @@
 ```HTML
 <p data-validation-parent="exampleId" data-validation-msg="Fill this out first"></p>
 ```
+
+_An example_ where this is used, is on the button to activate the configurator for a plot. Before the contractor can activate it, it checks to see if the closing date has been filled out.
 
 ## Modal system
 
