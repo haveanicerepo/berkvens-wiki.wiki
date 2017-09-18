@@ -2,10 +2,12 @@
 
 **1. Source/parent**  
 When this button is clicked, it triggers the following actions:
-- Gets all associated DOM elements via 'data-validation-paren="[data-validation-id]"'
+- Gets all associated DOM elements via 'data-validation-parent="[data-validation-id]"'
 - Checks to see if any of them are empty, if so:
     - Each element that is empty gets an individual error message
     - The trigger's other event handlers are removed
+
+#### To use this:
 ```HTML
 <button class="js-linked-validation" data-validation-id="exampleId">When I click this, validate something else</button>
 ```
