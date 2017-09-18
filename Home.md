@@ -1,6 +1,6 @@
 ## Linked Validation
 
-**1. Source/parent**
+**1. Source/parent**  
 When this button is clicked, it triggers the following actions:
 - Gets all associated DOM elements via 'data-validation-paren="[data-validation-id]"'
 - Checks to see if any of them are empty, if so:
@@ -10,7 +10,7 @@ When this button is clicked, it triggers the following actions:
 <button class="js-linked-validation" data-validation-id="exampleId">When I click this, validate something else</button>
 ```
 
-**2. Associate(s)**
+**2. Associate(s)**  
 ```HTML
 <p data-validation-parent="exampleId" data-validation-msg="Fill this out first"></p>
 ```
