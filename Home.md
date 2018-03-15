@@ -60,3 +60,19 @@ The data-modal-content is optional, and can be used to add dynamic content to th
 
 ## Tooltip system
  tooltip system
+
+## Editable content strings
+```HTML
+<div class="editable">
+    <h2 class="editable__label">Naam:</h2>
+    <span id="styleName-1" class="editable__text heading-2 heading-2--light">Puur</span>
+    <button class="editable__button link js-change-content"
+        type="button"
+        data-editable-ajax="/Contractor/Contractor/TestingAjax"
+        data-editable-target="styleName-1"
+        data-editable-save="Opslaan"
+        data-editable-maxlength="30">
+            Wijzig
+    </button>
+</div>
+```
